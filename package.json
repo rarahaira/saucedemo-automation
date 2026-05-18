@@ -1,0 +1,28 @@
+{
+  "name": "saucedemo-automation",
+  "version": "1.0.0",
+  "description": "Sauce Demo E2E Test Automation using Playwright with TypeScript and Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "page-object-model"
+  ],
+  "author": "QA Engineer - Amartha Assignment",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.2.0",
+    "dotenv": "^17.3.1",
+    "typescript": "^5.9.3"
+  }
+}
